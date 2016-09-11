@@ -34,7 +34,7 @@ Now that we have our software set-up we can proceed to join our bot to the serve
 5. Bot role: Only users with this role will use the most crucial commands (music functionality, etc). Remember to create this role on your discord as well.
 6. The bot should already be on your server, give the bot all possible permissions **BEFORE EXECUTING THE BOT**.
 
-###Running the bot
+##Running the bot
 1. Run antaresbot.jar on target folder.
 2. To stop the bot, use !logout command.
 

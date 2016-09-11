@@ -7,7 +7,7 @@ First of all, we're going to use some external software to use our music functio
 ###To install ffmpeg:
 1. Go to [FFMPEG](https://ffmpeg.zeranoe.com/builds) and download the appropriate compressed file for your computer (either the 32 bit or the 64 bit).
 2. Extract it wherever you want. 
-3. Add the bin directory of the ffmpeg file to your 'path' local variable. To do this, go to system in control panel and click advanced system setting. click on environmental variables and under system variables, look for a variable named path. Now add the bin directory here. Note: Add a ";" before pasting the directory here to avoid errors.   
+3. Add the bin directory of the ffmpeg file to your 'path' local variable. To do this, go to system in control panel and click advanced system settings. Click on environmental variables and under system variables, look for a variable named path. Click edit, go to the end and now add the bin directory here. Note: Add a "**;**" before pasting the directory here to avoid errors.   
 4. That's it!
 
 ###To install youtube-dl:
@@ -22,7 +22,7 @@ Now that we have our software set-up we can proceed to join our bot to the serve
 1. Go to [Discord Applications](https://discordapp.com/developers/applications/me).
 2. Create New Application, name your bot whatever you like.
 3. Create bot user.
-4. Visit this page: https://discordapp.com/oauth2/authorize?&client_id=CLIENT_ID&scope=bot REPLACE “CLIENT_ID” with your client ID provided on the app page (This should be a long ass number).
+4. Visit this page: https://discordapp.com/oauth2/authorize?&client_id=CLIENT_ID&scope=bot REPLACE “**CLIENT_ID**” with your client ID provided on the app page (This should be a long number).
 5. Select the server you want the bot to join.
 6. That's it!
 

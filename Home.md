@@ -39,8 +39,3 @@ Now that we have our software set-up we can proceed to join our bot to the serve
 ##Running the bot
 1. Run antaresbot.jar on target folder.
 2. To stop the bot, use !logout command.
-
-
-
-
-

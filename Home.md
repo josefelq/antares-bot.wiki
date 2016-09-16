@@ -1,8 +1,9 @@
 #Installation Guide
-NOTE: Current build only works on Windows OS.
+NOTE: Current build only works on Windows OS. 
 
 ##First time setup
-First of all, we're going to use some external software to use our music functionality (ffmpeg and youtube-dl).
+First of all, we're going to use some external software to use our music functionality (ffmpeg and youtube-dl). 
+You must also have the latest Java version installed.
 
 ###To install ffmpeg:
 1. Go to [FFMPEG](https://ffmpeg.zeranoe.com/builds) and download the appropriate compressed file for your computer (either the 32 bit or the 64 bit).
